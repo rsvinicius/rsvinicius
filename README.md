@@ -22,15 +22,6 @@ Focused on data accuracy, resilient asynchronous workflows, and distributed back
 - **Alelo Brasil — Software Engineer** *(May 2021 – Jan 2026)*  
   Built core B2C card management services in Java and Kotlin (Spring Boot) for the Meu Alelo app (card listing, statements, invoices, balance transfers, lock/unlock), supporting millions of users with 99.99% availability during payday peaks. Decoupled synchronous bottlenecks with ActiveMQ and Spring Batch, applied Redis caching and circuit breakers, and ran zero-downtime schema changes on Oracle and MongoDB.
 
-## Open Source & Projects
-
-- **[MockK](https://github.com/mockk/mockk)** *(Merged Open-Source Contribution · [v1.14.0 release notes](https://github.com/mockk/mockk/releases/tag/1.14.0))*  
-  Fixed state leakage in verification mechanisms for Kotlin's mocking library, preserving hermetic test isolation.
-- **[dotme](https://github.com/rsvinicius/dotme)** *(Creator & Maintainer)*  
-  Declarative dotfiles management CLI with atomic symlink reconciliation, pattern filtering, and syntax validation.
-- **[Antifraud System](https://github.com/rsvinicius/antifraud-system)** *(PoC / Personal Project)*  
-  Spring Boot backend proof of concept implementing 4-tier RBAC, IP/card blocklists, and heuristic validation rules with dynamic limit feedback.
-
 ## Stack & Production Practices
 
 - **Languages & Frameworks:** Java, Kotlin, SQL, Bash · Spring Boot, Spring Batch, Spring Security, Quartz Scheduler
