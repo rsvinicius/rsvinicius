@@ -2,9 +2,10 @@
 
 Backend Engineer working with **Java, Kotlin, and Spring** across B2C consumer financial platforms and backoffice billing and reporting systems.  
 Focused on data accuracy, resilient asynchronous workflows, and distributed backend engineering transferable to any reliability-critical domain.  
+Rio Verde, Brazil · UTC-3 (US & EU overlap)  
 **Open to international remote roles.**
 
-[Portfolio](https://rsvinicius.github.io/portfolio/) · [Resume (PDF)](https://github.com/rsvinicius/resume/blob/main/pdf/Vinicius_Silva_CV_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/rs-vinicius/) · [vrodrigues.code@gmail.com](mailto:vrodrigues.code@gmail.com)
+[Portfolio](https://rsvinicius.github.io/portfolio/) · [Writing](https://rsvinicius.github.io/portfolio/writing/) · [Resume (PDF)](https://github.com/rsvinicius/resume/blob/main/pdf/Vinicius_Silva_CV_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/rs-vinicius/) · [vrodrigues.code@gmail.com](mailto:vrodrigues.code@gmail.com)
 
 ---
 
@@ -20,7 +21,7 @@ Focused on data accuracy, resilient asynchronous workflows, and distributed back
 - **Trustly — Software Engineer** *(Jan 2026 – Present)*  
   Java backend development across Backoffice (merchant billing and settlement/reconciliation reporting with Spring Batch and Quartz), B2C Consumer Portal, and Consumer Gateway APIs for external chatbots and partners, integrating low-memory file streaming (PDF, ZIP, CSV) with other teams' AWS S3, Lambda, and SFTP delivery.
 - **Alelo Brasil — Software Engineer** *(May 2021 – Jan 2026)*  
-  Built core B2C card management services in Java and Kotlin (Spring Boot) for the Meu Alelo app (card listing, statements, invoices, balance transfers, lock/unlock), supporting millions of users with 99.99% availability during payday peaks. Decoupled synchronous bottlenecks with ActiveMQ and Spring Batch, applied Redis caching and circuit breakers, and ran zero-downtime schema changes on Oracle and MongoDB.
+  Built core B2C card management services in Java and Kotlin (Spring Boot) for the Meu Alelo app (card listing, statements, invoices, balance transfers, lock/unlock), supporting 10M+ users and 500M+ monthly requests with 99.99% availability during payday peaks. Decoupled synchronous bottlenecks with ActiveMQ and Spring Batch, applied Redis caching and circuit breakers, and ran zero-downtime schema changes on Oracle and MongoDB.
 
 ## Stack & Production Practices
 
