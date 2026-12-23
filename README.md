@@ -5,7 +5,7 @@ Focused on data accuracy, resilient asynchronous workflows, and distributed back
 Rio Verde, Brazil · UTC-3 (US & EU overlap)  
 **Open to international remote roles.**
 
-[Portfolio](https://rsvinicius.github.io/portfolio/) · [Writing](https://rsvinicius.github.io/portfolio/writing/) · [Resume (PDF)](https://github.com/rsvinicius/resume/blob/main/pdf/Vinicius_Silva_CV_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/rs-vinicius/) · [vrodrigues.code@gmail.com](mailto:vrodrigues.code@gmail.com)
+[Portfolio](https://rsvinicius.com/) · [Writing](https://rsvinicius.com/writing/) · [Resume (PDF)](https://github.com/rsvinicius/resume/blob/main/pdf/Vinicius_Silva_CV_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/rs-vinicius/) · [vrodrigues.code@gmail.com](mailto:vrodrigues.code@gmail.com)
 
 ---
 
