@@ -1,6 +1,6 @@
 # Vinícius Rodrigues Silva
 
-I'm a **Backend Engineer working with Java, Kotlin, and Spring Boot**. I build distributed systems, REST APIs, and microservices for high-scale consumer platforms, with a focus on asynchronous workflows and data correctness.
+I'm a backend engineer working with Java, Kotlin, and Spring Boot. I build distributed systems, REST APIs, and microservices for high-scale consumer platforms. My work includes asynchronous workflows and billing controls for data correctness.
 
 I use AI coding agents daily and wrote about [reviewing outcomes before approving changes](https://rsvinicius.com/writing/approve-outcomes-not-steps/).
 
