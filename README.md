@@ -16,6 +16,6 @@ I use AI coding agents daily and wrote about [reviewing outcomes before approvin
 ## Technical Skills
 
 - **Backend:** Java, Kotlin, Spring Boot, Spring Batch, Spring Security, Quartz, ActiveMQ
-- **Data:** SQL queries, locks, and indexes at the application level; PostgreSQL, MySQL, Oracle, MongoDB, Redis
-- **Delivery & quality:** Azure DevOps, Git, Linux, Datadog, Dynatrace, Kibana; OpenShift (deployment context), Docker (local development), GitHub Actions (personal projects)
+- **Data:** SQL, PostgreSQL, MySQL, Oracle, MongoDB, Redis
+- **Delivery & quality:** Azure DevOps CI/CD, OpenShift, Docker, GitHub Actions, Git, Linux, Datadog, Dynatrace, Kibana
 - **Practices:** AI-assisted development (coding agents, agent skills)
