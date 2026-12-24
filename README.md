@@ -17,5 +17,5 @@ I use AI coding agents daily and wrote about [reviewing outcomes before approvin
 
 - **Backend:** Java, Kotlin, Spring Boot, Spring Batch, Spring Security, Quartz, ActiveMQ
 - **Data:** SQL, PostgreSQL, MySQL, Oracle, MongoDB, Redis
-- **Delivery & quality:** Azure DevOps CI/CD, OpenShift, Docker, GitHub Actions, Git, Linux, Datadog, Dynatrace, Kibana
+- **Delivery, CI/CD & quality:** Bamboo, Azure DevOps, GitHub Actions, OpenShift, Docker, Git, Linux, Datadog, Dynatrace, Kibana
 - **Practices:** AI-assisted development (coding agents, agent skills)
