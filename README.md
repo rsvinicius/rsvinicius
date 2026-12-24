@@ -10,8 +10,8 @@ I use AI coding agents daily and wrote about [reviewing outcomes before approvin
 
 ## Experience
 
-- **Trustly – Software Engineer** (Jan 2026 – Present): Own merchant billing and settlement and reconciliation reporting in the Backoffice. Shipped reports with retries and on-demand generation using Spring Batch and Quartz. A billing control protected tens of thousands of dollars per month in contracted revenue, and a discount fix eliminated incorrect charges of a similar magnitude. I also develop Java services for the Consumer Portal and Consumer Gateway REST API and mentor new engineers.
-- **Alelo Brasil – Software Engineer** (May 2021 – Jan 2026, including earlier junior and intern roles): Built core card management REST APIs and microservices in Java and Kotlin for Meu Alelo (10M+ users, 500M+ requests per month). Used Redis caching, circuit breakers, and connection pooling to sustain 99.99% availability during payday peaks. Moved work off the synchronous path with ActiveMQ and Spring Batch and helped reach at least 80% code coverage with automated tests.
+- **Trustly – Software Engineer** (Jan 2026 – Present): Work on merchant billing and Backoffice reporting for settlement and reconciliation. Shipped reports with retries and on-demand generation using Spring Batch and Quartz. A billing control protected tens of thousands of dollars per month in contracted revenue, and a discount fix eliminated incorrect charges of a similar magnitude. I also develop Java services for the Consumer Portal and Consumer Gateway REST API and mentor new engineers.
+- **Alelo Brasil – Software Engineer** (May 2021 – Jan 2026, including earlier junior and intern roles): Built core card management REST APIs and microservices in Java and Kotlin for Meu Alelo (10M+ users, 500M+ requests per month). Used Redis caching, circuit breakers, and connection pooling to sustain 99.99% availability during payday peaks. Moved work off the synchronous path with ActiveMQ and Spring Batch.
 
 ## Technical Skills
 
